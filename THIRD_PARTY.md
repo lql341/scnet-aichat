@@ -9,4 +9,4 @@ compiled inference runtime.
 | EVA-Qwen2.5 14B/32B | User-supplied GGUF model | Verify the exact model and quantization source before redistribution |
 | SCNet OpenAPI | Authentication, files, and Slurm job control | Platform API; users supply their own account credentials |
 
-The top-level MIT license applies only to code and documentation in this repository.
+The top-level MITNC-1.0 license applies only to code and documentation in this repository.
